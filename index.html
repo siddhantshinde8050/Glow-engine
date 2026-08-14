@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Glow — Smart Beauty Recommendations</title>
+  <meta name="description" content="Get personalized beauty product recommendations powered by real customer reviews. Takes just 6 questions."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="styles/main.css"/>
+  <!-- Favicon via emoji -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✨</text></svg>"/>
+</head>
+<body>
+  <div id="app"></div>
+
+  <!-- Data layer (load order matters) -->
+  <script src="data/products.js"></script>
+  <script src="data/reviews.js"></script>
+
+  <!-- App logic -->
+  <script src="js/recommender.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/ui.js"></script>
+
+  <!-- Boot -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      UI.renderLanding();
+    });
+  </script>
+</body>
+</html>

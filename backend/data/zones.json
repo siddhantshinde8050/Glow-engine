@@ -1,0 +1,52 @@
+{
+  "north": {
+    "label": "North Zone",
+    "cities": [
+      "Delhi",
+      "Chandigarh",
+      "Amritsar",
+      "Jaipur",
+      "Dehradun"
+    ]
+  },
+  "south": {
+    "label": "South Zone",
+    "cities": [
+      "Chennai",
+      "Bangalore",
+      "Hyderabad",
+      "Kochi",
+      "Coimbatore"
+    ]
+  },
+  "east": {
+    "label": "East Zone",
+    "cities": [
+      "Kolkata",
+      "Bhubaneswar",
+      "Patna",
+      "Guwahati",
+      "Ranchi"
+    ]
+  },
+  "west": {
+    "label": "West Zone",
+    "cities": [
+      "Mumbai",
+      "Ahmedabad",
+      "Pune",
+      "Surat",
+      "Vadodara"
+    ]
+  },
+  "central": {
+    "label": "Central Zone",
+    "cities": [
+      "Nagpur",
+      "Bhopal",
+      "Indore",
+      "Raipur",
+      "Gwalior"
+    ]
+  }
+}
